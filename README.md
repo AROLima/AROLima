@@ -6,7 +6,6 @@
 <p><b>Based in</b> 🇧🇷</p>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=AROLima&style=flat-square)](https://github.com/AROLima)
-[![Made with Love](https://img.shields.io/badge/made%20with-love-ff69b4?style=flat-square)](#)
 
 </div>
 
