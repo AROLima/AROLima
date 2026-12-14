@@ -1,68 +1,154 @@
+
 <div align="center">
 
-# 🐇 Anderson Rodrigo Lima — Full-Stack Developer  
-**Spring Boot • Angular • React**
+# 🐇 Anderson Rodrigo Lima
 
-<p><b>Based in</b> 🇧🇷</p>
+### Software Developer
 
-[![Profile Views](https://komarev.com/ghpvc/?username=AROLima&style=flat-square)](https://github.com/AROLima)
+**Backend Engineering · Software Architecture · Full-Stack Development**
+
+Based in Brazil 🇧🇷
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anderson-de-oliveiralima)
+[![Email](https://img.shields.io/badge/Email-24292e?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:rodrigo.lima546@hotmail.com)
 
 </div>
 
 ---
 
-## 🇬🇧 EN
-**Building clean backends and delightful UIs.**  
-Focus: **Java/Spring Boot**, **Angular**, **Flutter (mobile)**.  
-I care about **DX**, performance, and pixel-polish.
+## About me
 
-## 🇫🇷 FR
-**Je construis des backends propres et des interfaces soignées.**  
-Focus : **Java/Spring Boot**, **Angular**, **Flutter (mobile)**.  
-J’accorde de l’importance à la **DX**, aux performances et aux détails.
+I'm a software developer focused on building maintainable, scalable
+and reliable software, with a particular interest in software
+architecture, backend engineering and data-driven applications.
 
----
+I believe good software is not only about solving problems,
+but also about making solutions easier to understand, maintain,
+test and evolve.
 
-## 🧰 Tech Stack
-<div align="center">
+My current interests include:
 
-<!-- Languages -->
-<img alt="Java"       title="Java"       height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img alt="TypeScript" title="TypeScript" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img alt="JavaScript" title="JavaScript" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img alt="Dart"       title="Dart"       height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
-
-<!-- Backend -->
-<img alt="Spring"     title="Spring Boot" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-<img alt="Hibernate"  title="Hibernate"   height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-plain.svg" />
-<img alt="Maven"      title="Maven"       height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" />
-
-<!-- Frontend -->
-<img alt="Angular"    title="Angular"     height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" />
-<img alt="Flutter"    title="Flutter"     height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-<img alt="HTML5"      title="HTML5"       height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img alt="CSS3"       title="CSS3"        height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-
-<!-- Databases -->
-<img alt="PostgreSQL" title="PostgreSQL" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-
-<!-- Tools -->
-<img alt="Git"        title="Git"         height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img alt="Linux"      title="Linux"       height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img alt="Swagger"    title="Swagger / OpenAPI" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
-<img alt="Insomnia"   title="Insomnia"    height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" />
-
-</div>
+- Software Architecture and Design Patterns
+- Backend Engineering and API Development
+- Clean Code and Automated Testing
+- Data Engineering and Cloud Computing
+- DevOps and Containerization
 
 ---
 
-## 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/anderson-de-oliveiralima)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi!-ea4335?logo=gmail&style=flat-square)](mailto:rodrigo.lima546@hotmail.com)
+## Technical Expertise
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=cs,java,ts,js,py,dart)](https://skillicons.dev)
+
+### Backend Development
+
+[![Backend](https://skillicons.dev/icons?i=dotnet,spring,nestjs,hibernate,maven)](https://skillicons.dev)
+
+### Frontend & Mobile Development
+
+[![Frontend](https://skillicons.dev/icons?i=angular,react,nextjs,flutter,html,css)](https://skillicons.dev)
+
+### Databases & Data Engineering
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mongodb)](https://skillicons.dev)
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-24292e?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![Databricks](https://img.shields.io/badge/Databricks-24292e?style=flat-square&logo=databricks&logoColor=FF3621)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-24292e?style=flat-square)
+
+### Infrastructure & Development Tools
+
+[![Tools](https://skillicons.dev/icons?i=docker,linux,git,github,aws,bash)](https://skillicons.dev)
+
+---
+
+## Engineering Principles
+
+| Architecture | Software Quality |
+| :--- | :--- |
+| Clean Architecture | Clean Code |
+| SOLID Principles | Automated Testing |
+| Domain Modeling | Separation of Concerns |
+| Dependency Inversion | Maintainability |
+| Design Patterns | Testability |
+
+---
+
+## Current Projects
+
+### ServiceDesk
+
+A ticket management system designed to explore software
+architecture, domain modeling and automated testing.
+
+**Technical focus:**
+
+- Clean Architecture
+- SOLID principles
+- Domain entities and business rules
+- Dependency injection
+- Unit testing with xUnit
+- Application use cases
+
+`C#` `.NET` `ASP.NET Core` `xUnit`
+
+### Erebus
+
+An experimental project exploring systems development
+with Rust, containerization and DevOps practices.
+
+`Rust` `Docker` `DevOps`
+
+### Data Engineering MVP
+
+A cloud-based data pipeline developed as an academic
+project, exploring data ingestion, transformation,
+analytical modeling and business insights.
+
+**Technical focus:**
+
+- Lakehouse Architecture
+- Medallion Architecture
+- ETL pipelines
+- Analytical data modeling
+- Data visualization
+
+`Python` `Apache Spark` `Databricks` `Delta Lake`
+
+---
+
+## Currently Exploring
+
+[![Learning](https://skillicons.dev/icons?i=rust)](https://skillicons.dev)
+
+- Advanced Software Architecture
+- Distributed Systems
+- Systems Programming with Rust
+- Data Engineering
+- Cloud Infrastructure
+- CI/CD Pipelines
+
+---
+
+## À propos de moi 🇫🇷
+
+Développeur logiciel passionné par l'architecture
+logicielle, le développement backend et l'ingénierie
+des données.
+
+Je m'intéresse particulièrement à la conception de
+solutions fiables, évolutives, maintenables et testables.
+
+---
 
 <div align="center">
-  
-_« Livrer. Apprendre. Peaufiner. Recommencer. »_  
-🖤
+
+### Build with purpose. Design for change.
+
+*Concevoir. Développer. Apprendre. Évoluer.*
+
+🐇
 
 </div>
